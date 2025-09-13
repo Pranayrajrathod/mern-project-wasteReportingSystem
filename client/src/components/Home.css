@@ -1,0 +1,9 @@
+.home{
+    background-image: url('https://blog.imaginext.co.in/content/images/2023/06/beautiful-background-scenery-kerala-india_674045-3-transformed.jpeg');
+    background-repeat: 'no-repeat';
+    background-position: 'cover';
+    color: rgb(0,128,0,0.3);
+    font-size: 80px;
+    padding-top: 10%;
+    /* font-family: sans; */
+}
